@@ -1,0 +1,15 @@
+# סיסמאות ומפתחות
+.env
+.env.*
+*.pem
+*.key
+# הגדרות אישיות של קלוד קוד
+.claude/settings.local.json
+CLAUDE.local.md
+# נתונים שיוצאו מהמערכת
+*.csv
+*.xlsx
+# קבצים זמניים
+node_modules/
+.DS_Store
+Thumbs.db
